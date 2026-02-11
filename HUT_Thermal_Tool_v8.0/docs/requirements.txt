@@ -1,0 +1,12 @@
+# HUT Thermal Tool v8.0 - Python Requirements
+# Install with: pip install -r requirements.txt --break-system-packages
+
+opencv-contrib-python>=4.8.0
+pandas>=2.0.0,<2.2.0
+matplotlib>=3.7.0
+numpy>=1.24.0,<2.0.0
+tqdm>=4.65.0
+openpyxl>=3.1.0
+
+# Note: Using numpy <2.0.0 for compatibility
+# Using pandas <2.2.0 to avoid numba issues

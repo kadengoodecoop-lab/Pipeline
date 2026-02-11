@@ -1,0 +1,46 @@
+═══════════════════════════════════════════════════════════════════
+   HUT THERMAL ANALYSIS SUITE v8.0
+   The Easiest Thermal Analysis Tool Ever Made!
+═══════════════════════════════════════════════════════════════════
+
+🎉 WELCOME! You're just one click away from analyzing thermal data!
+
+┌─────────────────────────────────────────────────────────────────┐
+│  QUICK START (3 Steps)                                          │
+├─────────────────────────────────────────────────────────────────┤
+│                                                                 │
+│  1️⃣  Install Miniconda (if you don't have it)                  │
+│      → Download from: https://conda.io/miniconda.html           │
+│                                                                 │
+│  2️⃣  Double-click: LAUNCH.bat                                  │
+│      → First time: Sets up everything (2-3 minutes)             │
+│      → Future launches: Instant!                                │
+│                                                                 │
+│  3️⃣  Use the app!                                              │
+│      → Processing Pipeline tab: Process thermal videos          │
+│      → Aggregate Trends tab: Combine multiple sessions          │
+│                                                                 │
+└─────────────────────────────────────────────────────────────────┘
+
+📚 DOCUMENTATION
+
+  • README.md       - Overview and features
+  • QUICK_START.md  - Detailed step-by-step guide
+  • CHANGELOG.md    - What's new in v8.0
+
+✨ WHAT'S NEW IN v8.0
+
+  ✓ Single unified app with tabs (no more multiple windows!)
+  ✓ One-click launcher (LAUNCH.bat does everything)
+  ✓ Beautiful orange/sepia design (easy on the eyes)
+  ✓ Faster processing (optimized algorithms)
+  ✓ Better accuracy (improved marker detection)
+  ✓ Simpler setup (automatic environment creation)
+
+🎯 READY TO GO?
+
+Just double-click LAUNCH.bat and you're ready!
+
+═══════════════════════════════════════════════════════════════════
+Need help? Open QUICK_START.md for detailed instructions!
+═══════════════════════════════════════════════════════════════════
